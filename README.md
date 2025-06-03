@@ -1,3 +1,29 @@
-# Flocking Behavior 
+# Flocking Behavior
 
-![](./Flocking.gif) 
+![Flocking Animation](./Flocking.gif)
+
+This project is a simple and visual implementation of *flocking behavior*, inspired by the natural movement of birds, fish, or other animals that form cohesive groups.
+
+## 💡 About the Project
+
+This simulation demonstrates the three basic rules of flocking behavior introduced by Craig Reynolds:
+
+- **Separation** – Avoid crowding neighbors.
+- **Alignment** – Steer towards the average heading of neighbors.
+- **Cohesion** – Steer to move toward the average position of neighbors.
+
+By combining these rules, the agents (often called *boids*) exhibit complex, lifelike group motion.
+
+## 🛠️ Technologies Used
+
+- **JavaScript** – Logic and interactivity.
+- **HTML5 Canvas** – For rendering the simulation.
+- **Object-Oriented Programming (OOP)** – Used for structuring boid behaviors.
+
+## 🚀 Getting Started
+
+To try the simulation locally:
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/LauraEnjuto/Flocking-Behavior.git
