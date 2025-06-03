@@ -16,9 +16,9 @@ By combining these rules, the agents (often called *boids*) exhibit complex, lif
 
 ## 🛠️ Technologies Used
 
-- **JavaScript** – Logic and interactivity.
-- **HTML5 Canvas** – For rendering the simulation.
-- **Object-Oriented Programming (OOP)** – Used for structuring boid behaviors.
+- **Unity Engine** – For game development and real-time simulation.
+- **C#** – For scripting the behavior of the boids (agents).
+- **Object-Oriented Programming (OOP)** – Used to structure the logic for separation, alignment, and cohesion.
 
 ## 🚀 Getting Started
 
