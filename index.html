@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+  <title>Flocking Behavior</title>
+  <style>
+    html, body { margin: 0; height: 100%; overflow: hidden; background: linear-gradient(#5fc4d4, #1f9dbe 45%, #0b4a7e); }
+    body { font: 500 15px/1.4 system-ui, sans-serif; color: #fff; }
+    canvas { display: block; width: 100vw; height: 100vh; height: 100dvh; opacity: 0; transition: opacity 1s; touch-action: none; cursor: grab; outline: none; }
+    canvas:active { cursor: grabbing; }
+    canvas.ready { opacity: 1; }
+    #loading { position: fixed; inset: 0; display: grid; place-content: center; gap: 14px; text-align: center; transition: opacity .6s; pointer-events: none; }
+    #track { width: min(240px, 60vw); height: 6px; border-radius: 6px; background: #ffffff40; overflow: hidden; }
+    #bar { width: 0; height: 100%; border-radius: 6px; background: #fff; transition: width .2s; }
+    #hint { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); width: max-content; max-width: 86vw; box-sizing: border-box; padding: 9px 18px; border-radius: 22px; background: #06406bb0; text-align: center; opacity: 0; transition: opacity .8s; pointer-events: none; }
+    #hint.visible { opacity: 1; }
+    #repo { position: fixed; top: 16px; right: 16px; padding: 7px 14px; border-radius: 20px; background: #06406bb0; color: #fff; text-decoration: none; }
+    #repo:hover, #repo:focus-visible { background: #06406b; }
+  </style>
+</head>
+<body>
+  <canvas id="unity-canvas" tabindex="-1" aria-label="Flocking Behavior"></canvas>
+  <div id="loading"><span id="status" role="status"></span><div id="track"><div id="bar"></div></div></div>
+  <div id="hint"></div>
+  <a id="repo" href="https://github.com/LauraEnjuto/Flocking-Behavior">GitHub</a>
+
+  <script src="Build/58e2d454ec2abda8cba39f43c2cca249.loader.js"></script>
+  <script>
+    const isSpanish = navigator.language.toLowerCase().startsWith("es");
+    const isTouch = matchMedia("(pointer: coarse)").matches;
+    const text = isSpanish
+      ? { loading: "Llenando el acuario…", error: "No se ha podido cargar la demo en este navegador.", mouse: "Arrastra para girar · Rueda para acercarte", touch: "Desliza para girar · Pellizca para acercarte" }
+      : { loading: "Filling the aquarium…", error: "The demo could not load in this browser.", mouse: "Drag to look around · Scroll to zoom", touch: "Swipe to look around · Pinch to zoom" };
+
+    document.documentElement.lang = isSpanish ? "es" : "en";
+    const canvas = document.getElementById("unity-canvas");
+    const loading = document.getElementById("loading");
+    const status = document.getElementById("status");
+    const hint = document.getElementById("hint");
+    status.textContent = text.loading;
+    hint.textContent = isTouch ? text.touch : text.mouse;
+
+    createUnityInstance(canvas, {
+      dataUrl: "Build/fb5240921917b31bb4fb551f5247e722.data.unityweb",
+      frameworkUrl: "Build/e9aa591d506a684df18a67152c2e011f.framework.js.unityweb",
+      codeUrl: "Build/b6f824efad0d54d891d757f89ffa0a26.wasm.unityweb",
+      streamingAssetsUrl: "StreamingAssets",
+      companyName: "DefaultCompany",
+      productName: "Steering Behaviors",
+      productVersion: "0.1",
+      devicePixelRatio: Math.min(window.devicePixelRatio, isTouch ? 1.5 : 2),
+    }, progress => {
+      document.getElementById("bar").style.width = `${progress * 100}%`;
+    }).then(() => {
+      loading.style.opacity = 0;
+      canvas.classList.add("ready");
+      hint.classList.add("visible");
+      canvas.addEventListener("pointerdown", () => setTimeout(() => hint.classList.remove("visible"), 1200), { once: true });
+    }).catch(error => {
+      console.error(error);
+      document.getElementById("track").remove();
+      status.textContent = text.error;
+    });
+  </script>
+</body>
+</html>
