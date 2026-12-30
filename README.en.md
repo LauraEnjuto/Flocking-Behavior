@@ -11,7 +11,9 @@
   <img src="https://img.shields.io/badge/OOP-boids-1fa8a2?style=flat-square&labelColor=141925" alt="OOP" />
 </p>
 
-![Flocking Animation](./Flocking-underwater.gif)
+<p align="center">
+  <img src="Flocking-underwater.gif" alt="Flocking Animation" width="100%" />
+</p>
 
 This project is a simple and visual implementation of *flocking behavior*, inspired by the natural movement of birds, fish, or other animals that form cohesive groups.
 

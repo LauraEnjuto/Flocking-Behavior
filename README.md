@@ -11,7 +11,9 @@
   <img src="https://img.shields.io/badge/POO-boids-1fa8a2?style=flat-square&labelColor=141925" alt="POO" />
 </p>
 
-![Animación del flocking](./Flocking-underwater.gif)
+<p align="center">
+  <img src="Flocking-underwater.gif" alt="Animación del flocking" width="100%" />
+</p>
 
 Este proyecto es una implementación sencilla y visual del *flocking behavior* (comportamiento de bandada), inspirada en el movimiento natural de pájaros, peces y otros animales que forman grupos cohesionados.
 
