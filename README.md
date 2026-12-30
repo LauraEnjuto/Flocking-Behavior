@@ -27,3 +27,8 @@ To try the simulation locally:
 1. Clone the repository:
    ```bash
    git clone https://github.com/LauraEnjuto/Flocking-Behavior.git
+   ```
+2. Open the project with **Unity 6** (6000.0.53f1).
+3. Open `Assets/Scenes/Flocking Scene.unity` and press **Play**.
+
+Tweak the flock from the `Flock Fishes Spawner` object, and the camera from the `CameraOrbit` component on the Main Camera.
