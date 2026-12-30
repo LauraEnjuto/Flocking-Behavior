@@ -47054,8 +47054,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1990769175}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.07625059, y: 0.00000004358413, z: -0.000000003333019, w: 0.99708873}
-  m_LocalPosition: {x: -0.000002272992, y: 0, z: -26}
+  m_LocalRotation: {x: 0.07845909, y: 0, z: 0, w: 0.99691737}
+  m_LocalPosition: {x: 0, y: 0.06729603, z: -25.679897}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -47134,12 +47134,18 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   orbitCenter: {x: 0, y: -4, z: 0}
-  orbitRadiusMeters: 26
-  heightMeters: 4
-  orbitSpeedDegrees: 2.5
-  startAngleDegrees: 180
+  startDistanceMeters: 26
+  startYawDegrees: 0
+  startPitchDegrees: 9
+  idleSpeedDegrees: 2.5
+  idleDelaySeconds: 2
   driftHeightMeters: 1.5
   driftPeriodSeconds: 18
+  dragDegreesPerScreen: 150
+  zoomPerScrollStep: 0.1
+  pitchLimitsDegrees: {x: -15, y: 70}
+  distanceLimitsMeters: {x: 10, y: 32}
+  smoothing: 8
 --- !u!1 &1995515193
 GameObject:
   m_ObjectHideFlags: 0

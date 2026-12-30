@@ -4,5 +4,9 @@
 EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
-  m_Scenes: []
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Flocking Scene.unity
+    guid: 596a80b3b9d963b43a8f2944b99fdd9c
   m_configObjects: {}
+  m_UseUCBPForAssetBundles: 0

@@ -12,7 +12,11 @@
 </p>
 
 <p align="center">
-  <img src="Flocking-underwater.gif" alt="Flocking Animation" width="100%" />
+  <a href="https://lauraenjuto.github.io/Flocking-Behavior/"><img src="https://img.shields.io/badge/Live%20demo-%E2%86%92-1fa8a2?style=for-the-badge&labelColor=ff4f9a" alt="Open the live demo" height="36" /></a>
+</p>
+
+<p align="center">
+  <a href="https://lauraenjuto.github.io/Flocking-Behavior/"><img src="Flocking-underwater.gif" alt="Flocking Animation" width="100%" /></a>
 </p>
 
 This project is a simple and visual implementation of *flocking behavior*, inspired by the natural movement of birds, fish, or other animals that form cohesive groups.
