@@ -1,34 +1,45 @@
 # Flocking Behavior
 
-![Flocking Animation](./Flocking.gif)
+<p align="center">
+  <a href="README.md"><img src="https://img.shields.io/badge/Espa%C3%B1ol-ff4f9a?style=for-the-badge" alt="Español" /></a>
+  <a href="README.en.md"><img src="https://img.shields.io/badge/English-252d3f?style=for-the-badge" alt="English" /></a>
+</p>
 
-This project is a simple and visual implementation of *flocking behavior*, inspired by the natural movement of birds, fish, or other animals that form cohesive groups.
+<p align="center">
+  <img src="https://img.shields.io/badge/Unity-6.0-8a66e0?style=flat-square&labelColor=141925&logo=unity&logoColor=white" alt="Unity 6.0" />
+  <img src="https://img.shields.io/badge/C%23-.NET-1eb07a?style=flat-square&labelColor=141925&logo=dotnet&logoColor=white" alt="C#" />
+  <img src="https://img.shields.io/badge/POO-boids-1fa8a2?style=flat-square&labelColor=141925" alt="POO" />
+</p>
 
-## 💡 About the Project
+![Animación del flocking](./Flocking-underwater.gif)
 
-This simulation demonstrates the three basic rules of flocking behavior introduced by Craig Reynolds:
+Este proyecto es una implementación sencilla y visual del *flocking behavior* (comportamiento de bandada), inspirada en el movimiento natural de pájaros, peces y otros animales que forman grupos cohesionados.
 
-- **Separation** – Avoid crowding neighbors.
-- **Alignment** – Steer towards the average heading of neighbors.
-- **Cohesion** – Steer to move toward the average position of neighbors.
+## 💡 Sobre el proyecto
 
-By combining these rules, the agents (often called *boids*) exhibit complex, lifelike group motion.
+Esta simulación muestra las tres reglas básicas del flocking que introdujo Craig Reynolds:
 
-## 🛠️ Technologies Used
+- **Separación** – Evitar amontonarse con los vecinos.
+- **Alineación** – Girar hacia la dirección media de los vecinos.
+- **Cohesión** – Moverse hacia la posición media de los vecinos.
 
-- **Unity Engine** – For game development and real-time simulation.
-- **C#** – For scripting the behavior of the boids (agents).
-- **Object-Oriented Programming (OOP)** – Used to structure the logic for separation, alignment, and cohesion.
+Al combinar estas reglas, los agentes (también llamados *boids*) se mueven en grupo de forma compleja y realista.
 
-## 🚀 Getting Started
+## 🛠️ Tecnologías
 
-To try the simulation locally:
+- **Unity** – Para el desarrollo y la simulación en tiempo real.
+- **C#** – Para programar el comportamiento de los boids (agentes).
+- **Programación orientada a objetos (POO)** – Para estructurar la lógica de separación, alineación y cohesión.
 
-1. Clone the repository:
+## 🚀 Cómo probarlo
+
+Para probar la simulación en tu ordenador:
+
+1. Clona el repositorio:
    ```bash
    git clone https://github.com/LauraEnjuto/Flocking-Behavior.git
    ```
-2. Open the project with **Unity 6** (6000.0.53f1).
-3. Open `Assets/Scenes/Flocking Scene.unity` and press **Play**.
+2. Abre el proyecto con **Unity 6** (6000.0.53f1).
+3. Abre `Assets/Scenes/Flocking Scene.unity` y dale a **Play**.
 
-Tweak the flock from the `Flock Fishes Spawner` object, and the camera from the `CameraOrbit` component on the Main Camera.
+Puedes ajustar el banco de peces en el objeto `Flock Fishes Spawner` y la cámara en el componente `CameraOrbit` de la Main Camera.
